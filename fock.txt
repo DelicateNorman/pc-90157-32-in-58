@@ -1,0 +1,2 @@
+80 paired Gram tests 3.330784720099489e-15
+8 mixed ensembles, 128 states each 8.88273926540305e-16

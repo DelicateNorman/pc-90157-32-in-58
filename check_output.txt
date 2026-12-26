@@ -1,0 +1,42 @@
+(3, 13, 13) (784, 186, 347, 103) prefix margin 0.053740715
+(4, 12, 13) (819, 204, 371, 105) prefix margin 0.11896971
+(5, 11, 13) (804, 207, 369, 107) prefix margin 0.110050212
+(6, 10, 13) (807, 208, 370, 109) prefix margin 0.082934584
+(7, 9, 13) (816, 215, 377, 111) prefix margin 0.090919787
+(8, 8, 13) (843, 220, 387, 113) prefix margin 0.005691367
+(3, 13, 13) (784, 186, 347, 103) prefix margin 0.053740762
+(4, 12, 13) (819, 204, 371, 105) prefix margin 0.118969717
+(5, 11, 13) (804, 207, 369, 107) prefix margin 0.110050223
+(6, 10, 13) (807, 208, 370, 109) prefix margin 0.082934587
+(7, 9, 13) (816, 215, 377, 111) prefix margin 0.090919794
+(8, 8, 13) (843, 220, 387, 113) prefix margin 0.005691377
+All 15 cuts, 102 move destinations, transfer coefficients, corruptions rejected 15 102 12620 132
+r 3 multipliers, pivots, zero coordinates 699 295 89
+r 4 multipliers, pivots, zero coordinates 745 326 96
+r 5 multipliers, pivots, zero coordinates 779 359 107
+r 5 multipliers, pivots, zero coordinates 778 358 107
+r 6 multipliers, pivots, zero coordinates 785 363 109
+r 6 multipliers, pivots, zero coordinates 784 362 109
+r 7 single-prefix and nested prices 18 22
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 797 373 111
+r 7 multipliers, pivots, zero coordinates 796 372 111
+r 8 trace adjustment 60/203 3120/1421 reverse sign rejected
+r 8 sector tree 16 6 448
+r 8 multipliers, pivots, zero coordinates 822 381 113
+r 8 multipliers, pivots, zero coordinates 822 381 113
+r 8 multipliers, pivots, zero coordinates 824 383 113
+r 8 profile and spectral checks 2300 597 (30, 766398) (7, 48, 62) 1 11
+r 8 multipliers, pivots, zero coordinates 823 382 113
+r 8 profile and spectral checks 250 609 (30, 714303) (5, 30, 40) 1 7
+initial 29 254 318623051 142401
+direction cells 29 5
+extrema 29 79/200 -0.0008644059562572777
+extrema 29 1 -0.3524196397704909
+gain replay 29 749/4
+Totals for 17 records 13439 6200 1846
+All 17 final-multiplier alterations rejected
